@@ -1,0 +1,18 @@
+# Secrets & API keys (never commit)
+.env
+.env.*
+*api*key*.txt
+auth.json
+models.json
+secrets/
+
+# Local OS / editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+*.tmp
+
+# Optional: private drafts folder if you create one
+private/
+drafts_private/
